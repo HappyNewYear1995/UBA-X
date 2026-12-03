@@ -1,0 +1,50 @@
+UBA-X · 数智化用户行为洞察与分析系统
+Copyright 2026 华年科技 (huanniankj)
+
+This product includes software developed at 华年科技 (huanniankj).
+
+本作品依据 Apache License, Version 2.0 授权，完整条款见同目录下的 LICENSE 文件。
+
+=======================================================================
+第三方组件声明 / Third-party components
+=======================================================================
+
+下列组件不属于本作品，各自遵循其原始许可证；它们通过包管理器在构建时引入，
+不随本仓库源码分发。
+
+后端 backend/（Maven 依赖）
+  - Spring Boot / Spring Framework / Spring Security / Spring Data JPA   Apache-2.0
+  - Jackson                                                              Apache-2.0
+  - JJWT（jjwt-api / jjwt-impl / jjwt-jackson）                          Apache-2.0
+  - Playwright for Java                                                  Apache-2.0
+  - Project Lombok                                                       MIT
+  - H2 Database Engine                                                   MPL-2.0 / EPL-1.0
+        仅用于本地开发 profile（--spring.profiles.active=local）
+  - MySQL Connector/J                                                    GPL-2.0 with Universal FOSS Exception
+        见下方专门说明
+
+前端 frontend/（npm 依赖，构建产物 frontend/dist 中打包）
+  - Vue / Vue Router / Pinia                                             MIT
+  - Element Plus / @element-plus/icons-vue                               MIT
+  - axios                                                                MIT
+  - ECharts                                                              Apache-2.0
+  - Vite / @vitejs/plugin-vue                                            MIT
+
+本地工具链 .tools/（已在 .gitignore 中排除，不随仓库分发）
+  - Apache Maven                                                         Apache-2.0
+  - OpenJDK 17                                                           GPL-2.0 with Classpath Exception
+
+-----------------------------------------------------------------------
+关于 MySQL Connector/J（GPL-2.0 with Universal FOSS Exception）
+-----------------------------------------------------------------------
+MySQL Connector/J 以 GNU GPL v2 附 Oracle「Universal FOSS Exception」条款分发，
+其许可与本作品的 Apache-2.0 相互独立：本项目的 Apache-2.0 授权不覆盖该驱动自身
+的条款。若你要分发包含该驱动的制品（例如打包后的 fat jar），请自行遵循其许可
+要求，或改用许可更宽松的等价驱动（如 MariaDB Connector/J，LGPL-2.1）。
+
+-----------------------------------------------------------------------
+商标 / Trademarks
+-----------------------------------------------------------------------
+Apache License 2.0 第 6 条不授予使用权利人商标、商号或产品名称的许可。
+「UBA-X」及「华年科技」名称与标识仅可用于合理描述本作品来源，未经书面许可
+不得用于背书或推广衍生产品。

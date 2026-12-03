@@ -17,6 +17,18 @@
     <name>ubax-server</name>
     <description>UBA-X Digital User Behavior Analytics Platform</description>
 
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <organization>
+        <name>华年科技 (huanniankj)</name>
+    </organization>
+
     <properties>
         <java.version>17</java.version>
         <jjwt.version>0.12.6</jjwt.version>

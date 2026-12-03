@@ -279,4 +279,14 @@ ubax/
 
 ## 许可
 
-本项目为内部产品代码，未附开源许可证。如需对外分发请先明确授权。
+本项目基于 **Apache License 2.0** 开源，版权归 **华年科技 (huanniankj)** 所有。
+完整条款见 [LICENSE](LICENSE)，第三方组件与归属声明见 [NOTICE](NOTICE)。
+
+你可以在遵循 Apache-2.0 的前提下自由使用、修改与分发本项目，包括商用；分发时需
+保留 LICENSE 与 NOTICE、并在修改过的文件中作出显著变更说明。Apache-2.0 附带明确的
+专利授权条款，但不授予商标使用权——「UBA-X」「华年科技」名称与标识未经许可不得用于
+背书或推广衍生产品。
+
+> 注意：依赖项 `mysql-connector-j` 以 GPL-2.0 附 Universal FOSS Exception 分发，
+> 其许可独立于本项目的 Apache-2.0。若你要对外分发打包后的 fat jar，请自行确认该
+> 驱动的合规要求，或改用 MariaDB Connector/J 等替代驱动，详见 NOTICE。
